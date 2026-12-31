@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000">
+  <title>거울실록</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 29 9.5v13L16 30 3 22.5v-13z' fill='%23ffd60a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <filter id="frametint" color-interpolation-filters="sRGB">
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1" intercept="0"/>
+        <feFuncG type="linear" slope="1" intercept="0"/>
+        <feFuncB type="linear" slope="1" intercept="0"/>
+      </feComponentTransfer>
+    </filter>
+  </svg>
+  <header id="bar"></header>
+  <main id="app"></main>
+  <dialog id="sheet" aria-label="단원 상세"></dialog>
+  <dialog id="manual" aria-label="설명서"></dialog>
+  <dialog id="speech" aria-label="단장의 한마디"></dialog>
+  <div id="tip" popover="manual" role="tooltip"></div>
+  <script src="js/data.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/camp.js"></script>
+  <script src="js/sheet.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/picker.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

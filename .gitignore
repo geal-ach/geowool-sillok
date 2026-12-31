@@ -1,0 +1,23 @@
+# 백업과 작업 산출물
+백업_v*/
+*.png
+!assets/**/*.png
+!push-pins/**/*.png
+*.txt
+*.md
+!README.md
+
+# 개인 메모와 프롬프트
+기획씨앗.md
+클코프롬프트_*.md
+확인목록_*.md
+chatgpt-*.md
+
+# 임시
+*.json
+!package.json
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+node_modules/
